@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.11](https://github.com/HamoBoker/nuxt-remeda/compare/v1.0.10...v1.0.11) (2026-06-14)
+
+### 📦 Chores
+
+* **deps:** update dependencies and pnpm configuration ([88c437e](https://github.com/HamoBoker/nuxt-remeda/commit/88c437ec6cd1588819076e4742fe8e6e94a27f61))
+
 ## [1.0.10](https://github.com/HamoBoker/nuxt-remeda/compare/v1.0.9...v1.0.10) (2026-04-13)
 
 ### 📦 Chores
