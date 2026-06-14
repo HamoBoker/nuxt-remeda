@@ -1,7 +1,7 @@
 {
   "name": "nuxt-remeda",
   "version": "1.0.10",
-  "packageManager": "pnpm@10.33.0",
+  "packageManager": "pnpm@11.6.0",
   "description": "Remeda for Nuxt",
   "keywords": [
     "nuxt",
@@ -46,16 +46,16 @@
     "release": "pnpm dlx release-it@latest"
   },
   "peerDependencies": {
-    "remeda": "^2.33.7"
+    "remeda": "^2.39.0"
   },
   "devDependencies": {
     "@nuxt/kit": "latest",
     "@nuxt/module-builder": "latest",
     "@nuxtjs/eslint-config-typescript": "latest",
-    "@release-it/conventional-changelog": "10.0.6",
+    "@release-it/conventional-changelog": "11.0.1",
     "conventional-changelog-conventionalcommits": "9.3.1",
     "eslint": "latest",
-    "nuxt": "^4.4.2",
-    "release-it": "19.2.4"
+    "nuxt": "^4.4.8",
+    "release-it": "20.2.0"
   }
 }
